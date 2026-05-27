@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "traffic-orchestrator",
+  "instructions": [
+    "docs/planejamento.md",
+    "tasks/README.md"
+  ],
+  "command": {
+    "traffic": {
+      "description": "Aciona o orquestrador do projeto Traffic Better",
+      "agent": "traffic-orchestrator",
+      "template": "Atue como orquestrador do Traffic Better. Analise o pedido do usuario, consulte docs/planejamento.md e tasks/ quando necessario, delegue mentalmente para os especialistas adequados e execute a proxima acao concreta. Pedido: $ARGUMENTS"
+    }
+  }
+}
