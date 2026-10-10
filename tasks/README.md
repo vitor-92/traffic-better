@@ -4,6 +4,7 @@ Esta pasta organiza o desenvolvimento do Traffic Better por fases. A ordem suger
 
 ## Fases
 
+- [00 - v0 testavel (fatia vertical, status atual)](./00-v0.md)
 - [01 - Fundacao](./01-fundacao.md)
 - [02 - Mapa e OpenStreetMap](./02-mapa-osm.md)
 - [03 - Editor de Propostas](./03-editor-propostas.md)
