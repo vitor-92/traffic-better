@@ -1,0 +1,12 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`golden: grafo de Itatiba centro > assinatura de sentidos, velocidades e faixas (muda so de proposito) 1`] = `"98b43e64fd90eac1"`;
+
+exports[`golden: grafo de Itatiba centro > contagens estaveis 1`] = `
+{
+  "km": 64,
+  "restrictions": 9,
+  "segments": 730,
+  "vertices": 523,
+}
+`;

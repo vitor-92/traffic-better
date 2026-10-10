@@ -1,0 +1,16 @@
+{
+  "name": "traffic-better",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @tb/web --filter @tb/worker dev",
+    "dev:web": "pnpm --filter @tb/web dev",
+    "dev:worker": "pnpm --filter @tb/worker dev",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "setup:sumo": "node scripts/setup-sumo.mjs"
+  }
+}

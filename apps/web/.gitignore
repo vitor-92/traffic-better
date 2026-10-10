@@ -1,0 +1,3 @@
+# copiado de node_modules/maplibre-gl no predev/prebuild
+public/maplibre-gl-worker.mjs
+next-env.d.ts
